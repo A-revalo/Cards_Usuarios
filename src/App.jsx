@@ -8,6 +8,9 @@ import 'react-toastify/dist/ReactToastify.css'
 import { motion } from 'framer-motion'
 import { CircularProgress } from '@mui/material'
 import { useAuth } from './context/AuthContext'
+import './App.css'
+
+
 
 export default function App() {
   const [usuarios, setUsuarios] = useState([])
@@ -91,7 +94,9 @@ export default function App() {
 
   return (
     <div className="min-h-screen bg-gray-100 p-4">
-      <button className='bg-red-500 text-white px-4 py-2 rounded' onClick={logout}>logout</button>
+      <div className="flex justify-end mb-4">
+      <button className='bg-green-500 text-white px-4 py-2 rounded' onClick={logout}>logout</button>
+    </div>
       <h1 className="text-2xl font-bold mb-4 text-center">
         Buscador interactivo
       </h1>
